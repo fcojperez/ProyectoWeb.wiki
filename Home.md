@@ -1,1 +1,2 @@
-[recursos](recursos)
+Indice
+[Recursos](recursos)
