@@ -7,9 +7,10 @@
             <title>
                 <ui:insert name="titulo">Titulo</ui:insert>
             </title>
-            <h:outputStylesheet name="resources/css/frontend.css" />
+            <h:outputStylesheet library="css/" name="frontend.css" />
         </h:head>
         <h:body>
+            <div id="contenedor">
             <div id="cabecera"><ui:insert name="cabecera" >Cabecera</ui:insert> </div>
             <div id="cuerpo">
                 <div id="registrate">
@@ -20,6 +21,7 @@
                 </div>
             </div>
             <div id="pie"></div>
+            </div>
         </h:body>
     </html>
 </f:view>

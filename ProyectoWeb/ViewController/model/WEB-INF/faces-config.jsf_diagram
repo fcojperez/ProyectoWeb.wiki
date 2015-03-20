@@ -46,7 +46,7 @@
       <property
          name="description">Navigation Case</property>
       <property
-         name="sdm:polyPoints">T30,-132.18396,7.737505,-124.061325,7.737505,T43</property>
+         name="sdm:polyPoints">T33,-130.5,7.948242,-123.5,7.948242,T44</property>
    </NavigationCase>
    <Page
       id="Page21">
@@ -69,7 +69,7 @@
       <property
          name="description">Navigation Case</property>
       <property
-         name="sdm:polyPoints">B50,190.0,145.15898,-120.0,116.86015,B50</property>
+         name="sdm:polyPoints">B50,190.0,144.59766,-120.0,115.94824,B50</property>
    </NavigationCase>
    <NavigationCase
       islink="true"
@@ -81,7 +81,7 @@
       <property
          name="description">Navigation Case</property>
       <property
-         name="sdm:polyPoints">T43,185.93867,36.03634,194.06133,36.03634,T57</property>
+         name="sdm:polyPoints">T44,186.5,36.597656,193.5,36.597656,T56</property>
    </NavigationCase>
    <NavigationCase
       islink="true"
@@ -93,6 +93,6 @@
       <property
          name="description">Navigation Case</property>
       <property
-         name="sdm:polyPoints">L55,122.438675,-61.341015,-107.81604,7.737505,T70</property>
+         name="sdm:polyPoints">L54,123.0,-61.902344,-109.5,7.948242,T67</property>
    </NavigationCase>
 </SDM>

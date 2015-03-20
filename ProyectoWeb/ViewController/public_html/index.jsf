@@ -9,7 +9,21 @@
         
         <h:body>
             <ui:composition template="/WEB-INF/facelets/plantilla_frontend.jsf">
-            
+                <ui:define name="cabecera">
+                    <ui:include src="/WEB-INF/facelets/cabecera.jsf" />
+                </ui:define>
+                
+                <ui:define name="accede">
+                    <ui:include src="/WEB-INF/facelets/accede.jsf" />
+                </ui:define>
+                
+                <ui:define name="registra">
+                    <ui:include src="/WEB-INF/facelets/registra.jsf" />
+                </ui:define>
+                
+                <ui:define name="pie">
+                    <ui:include src="/WEB-INF/facelets/pie.jsf" />
+                </ui:define>
             </ui:composition>
         </h:body>
     </html>

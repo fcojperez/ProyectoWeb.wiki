@@ -4,7 +4,11 @@
     <html xmlns="http://www.w3.org/1999/xhtml">
         <h:head></h:head>
         <h:body>
-            <h:form></h:form>
+            <h:form>
+                <h:link value="Registrar usuario" outcome="register" >
+                    <h:graphicImage library="images/" name="registrate.png" alt="registrate" height="256" width="256" />
+                </h:link>
+            </h:form>
         </h:body>
     </html>
 </f:view>
